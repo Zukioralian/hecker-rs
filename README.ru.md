@@ -16,13 +16,31 @@ hollywood одним Rust-бинарником. Без tmux и внешних п
 
 ## Установка
 
+Через Cargo:
+
 ```sh
 cargo install omni-hollywood
 ```
 
-Или собрать самому:
+Homebrew:
 
 ```sh
+brew install Zukioralian/tap/omni-hollywood
+```
+
+mise:
+
+```sh
+mise use -g github:Zukioralian/omni-hollywood
+```
+
+Готовые архивы лежат на [странице релизов](https://github.com/Zukioralian/omni-hollywood/releases).
+
+Из исходников:
+
+```sh
+git clone https://github.com/Zukioralian/omni-hollywood
+cd omni-hollywood
 cargo build --release
 ```
 

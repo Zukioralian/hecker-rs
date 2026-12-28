@@ -1,0 +1,15 @@
+[package]
+name = "omni-hollywood"
+version = "0.10.0"
+edition = "2021"
+description = "hollywood in one Rust binary: no tmux, no external widgets"
+license = "Apache-2.0"
+repository = "https://github.com/Zukioralian/omni-hollywood"
+exclude = ["PROMPT.md", "shot.py", "screenshot*.png"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

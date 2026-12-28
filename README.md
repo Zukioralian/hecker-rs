@@ -16,13 +16,31 @@ Here every widget is built in, so nothing dies.
 
 ## Install
 
+With Cargo:
+
 ```sh
 cargo install omni-hollywood
 ```
 
-Or build it yourself:
+Homebrew:
 
 ```sh
+brew install Zukioralian/tap/omni-hollywood
+```
+
+mise:
+
+```sh
+mise use -g github:Zukioralian/omni-hollywood
+```
+
+Ready-made archives are on the [releases page](https://github.com/Zukioralian/omni-hollywood/releases).
+
+From source:
+
+```sh
+git clone https://github.com/Zukioralian/omni-hollywood
+cd omni-hollywood
 cargo build --release
 ```
 

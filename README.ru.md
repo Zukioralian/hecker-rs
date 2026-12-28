@@ -16,6 +16,18 @@ hollywood одним Rust-бинарником. Без tmux и внешних п
 
 ## Установка
 
+Скрипт установки спросит способ, папку и нужен ли алиас `hollywood`:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Zukioralian/omni-hollywood/main/install.sh | sh
+```
+
+На Windows:
+
+```powershell
+irm https://raw.githubusercontent.com/Zukioralian/omni-hollywood/main/install.ps1 | iex
+```
+
 Через Cargo:
 
 ```sh

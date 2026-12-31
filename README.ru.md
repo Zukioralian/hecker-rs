@@ -1,8 +1,8 @@
-# omni-hollywood
+# hecker-rs
 
 [English](README.md) | [Русский](README.ru.md)
 
-![omni-hollywood](docs/images/banner.svg)
+![hecker-rs](docs/images/banner.svg)
 
 hollywood одним Rust-бинарником. Без tmux и внешних программ: панели и
 виджеты рисует сам бинарник. Зависимостей ноль, только ANSI-эскейпы и
@@ -19,47 +19,47 @@ hollywood одним Rust-бинарником. Без tmux и внешних п
 Скрипт установки спросит способ, папку и нужен ли алиас `hollywood`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Zukioralian/omni-hollywood/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Zukioralian/hecker-rs/main/install.sh | sh
 ```
 
 На Windows:
 
 ```powershell
-irm https://raw.githubusercontent.com/Zukioralian/omni-hollywood/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Zukioralian/hecker-rs/main/install.ps1 | iex
 ```
 
 Через Cargo:
 
 ```sh
-cargo install omni-hollywood
+cargo install hecker-rs
 ```
 
 Homebrew:
 
 ```sh
-brew install Zukioralian/tap/omni-hollywood
+brew install Zukioralian/tap/hecker-rs
 ```
 
 mise:
 
 ```sh
-mise use -g github:Zukioralian/omni-hollywood
+mise use -g github:Zukioralian/hecker-rs
 ```
 
-Готовые архивы лежат на [странице релизов](https://github.com/Zukioralian/omni-hollywood/releases).
+Готовые архивы лежат на [странице релизов](https://github.com/Zukioralian/hecker-rs/releases).
 
 Из исходников:
 
 ```sh
-git clone https://github.com/Zukioralian/omni-hollywood
-cd omni-hollywood
+git clone https://github.com/Zukioralian/hecker-rs
+cd hecker-rs
 cargo build --release
 ```
 
 ## Запуск
 
 ```sh
-omni-hollywood -s 9 -d 8
+hecker-rs -s 9 -d 8
 ```
 
 - `-s` число панелей (по умолчанию 2 x число ядер, максимум 20, как в оригинале)
@@ -69,7 +69,7 @@ omni-hollywood -s 9 -d 8
 - `--widget cmatrix,htop,map` только перечисленные виджеты
 - `--og` вид оригинала вместе с багами: мёртвые и пустые панели, свои палитры у виджетов, карта jp2a, вкладки htop
 - `q` выход, `r` переставить, `space` пауза
-- конфиг: `~/.config/omni-hollywood/config.toml`, ключи `splits`, `delay`, `theme`
+- конфиг: `~/.config/hecker-rs/config.toml`, ключи `splits`, `delay`, `theme`
 
 ## Виджеты
 
@@ -95,7 +95,7 @@ logs, man, map, mplayer, pv, speedometer, sshart, stat, tree.
 
 ## Сравнение с оригиналом
 
-|  | hollywood (оригинал) | omni-hollywood |
+|  | hollywood (оригинал) | hecker-rs |
 |---|---|---|
 | виджеты | 20 shell-обёрток | те же 20, встроены |
 | зависимости | tmux/byobu + ~20 программ (htop, cmatrix, apg, ccze, figlet, jp2a, mplayer, pv, speedometer, bat, tree, errno, ssh-keygen, pygmentize...) | нет (только stty) |

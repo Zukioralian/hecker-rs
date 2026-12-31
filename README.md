@@ -1,8 +1,8 @@
-# omni-hollywood
+# hecker-rs
 
 [English](README.md) | [Русский](README.ru.md)
 
-![omni-hollywood](docs/images/banner.svg)
+![hecker-rs](docs/images/banner.svg)
 
 hollywood in one Rust binary. No tmux, no external programs: the binary
 draws the panels and widgets itself. Zero dependencies, just ANSI escapes
@@ -19,47 +19,47 @@ Here every widget is built in, so nothing dies.
 The install script asks how to install it, where to put it, and whether to add the `hollywood` alias:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Zukioralian/omni-hollywood/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/Zukioralian/hecker-rs/main/install.sh | sh
 ```
 
 On Windows:
 
 ```powershell
-irm https://raw.githubusercontent.com/Zukioralian/omni-hollywood/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Zukioralian/hecker-rs/main/install.ps1 | iex
 ```
 
 With Cargo:
 
 ```sh
-cargo install omni-hollywood
+cargo install hecker-rs
 ```
 
 Homebrew:
 
 ```sh
-brew install Zukioralian/tap/omni-hollywood
+brew install Zukioralian/tap/hecker-rs
 ```
 
 mise:
 
 ```sh
-mise use -g github:Zukioralian/omni-hollywood
+mise use -g github:Zukioralian/hecker-rs
 ```
 
-Ready-made archives are on the [releases page](https://github.com/Zukioralian/omni-hollywood/releases).
+Ready-made archives are on the [releases page](https://github.com/Zukioralian/hecker-rs/releases).
 
 From source:
 
 ```sh
-git clone https://github.com/Zukioralian/omni-hollywood
-cd omni-hollywood
+git clone https://github.com/Zukioralian/hecker-rs
+cd hecker-rs
 cargo build --release
 ```
 
 ## Run
 
 ```sh
-omni-hollywood -s 9 -d 8
+hecker-rs -s 9 -d 8
 ```
 
 - `-s` splits (default: 2 x CPU count, capped at 20, same as the original)
@@ -69,7 +69,7 @@ omni-hollywood -s 9 -d 8
 - `--widget cmatrix,htop,map` only the listed widgets
 - `--og` original look, bugs included: dead and empty panes, per-widget palettes, jp2a map, htop tabs
 - `q` quit, `r` rearrange, `space` pause
-- config: `~/.config/omni-hollywood/config.toml` with `splits`, `delay`, `theme`
+- config: `~/.config/hecker-rs/config.toml` with `splits`, `delay`, `theme`
 
 ## Widgets
 
@@ -94,7 +94,7 @@ numbers from `/proc`, tree walks `/sys`, stat shows real file data.
 
 ## vs original
 
-|  | hollywood (original) | omni-hollywood |
+|  | hollywood (original) | hecker-rs |
 |---|---|---|
 | widgets | 20 shell wrappers | same 20, built in |
 | runtime deps | tmux/byobu + ~20 programs (htop, cmatrix, apg, ccze, figlet, jp2a, mplayer, pv, speedometer, bat, tree, errno, ssh-keygen, pygmentize...) | none (stty only) |

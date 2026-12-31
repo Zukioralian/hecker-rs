@@ -1,4 +1,4 @@
-//! omni-hollywood: hollywood in one binary.
+//! hecker-rs: hollywood in one binary.
 //! No tmux, no external programs. Panels and widgets are drawn here.
 //! Zero dependencies: ANSI escapes + `stty` for raw mode and size.
 
@@ -73,8 +73,12 @@ fn main() {
                     only = list.split(',').filter_map(|n| Kind::ALL.iter()
                         .find(|k| k.name() == n.trim()).copied()).collect();
                 } }
+            "-V" | "--version" => {
+                println!("hecker-rs {}", env!("CARGO_PKG_VERSION"));
+                return;
+            }
             "-h" | "--help" => {
-                println!("omni-hollywood [-s splits] [-d seconds] [--theme default|green|amber|rose|mono]\n  [--seed N] [--widget cmatrix,htop,map] [--og original look, bugs included]\n  widgets: apg atop bat bmon cmatrix code errno figlet hexdump htop jp2a logs man map mplayer pv speedometer sshart stat tree\n  q quit, r rearrange, space pause\n  config: ~/.config/omni-hollywood/config.toml (splits, delay, theme)");
+                println!("hecker-rs [-s splits] [-d seconds] [--theme default|green|amber|rose|mono]\n  [--seed N] [--widget cmatrix,htop,map] [--og original look, bugs included]\n  widgets: apg atop bat bmon cmatrix code errno figlet hexdump htop jp2a logs man map mplayer pv speedometer sshart stat tree\n  q quit, r rearrange, space pause\n  config: ~/.config/hecker-rs/config.toml (splits, delay, theme)");
                 return;
             }
             _ => {}

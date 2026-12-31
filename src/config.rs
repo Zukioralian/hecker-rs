@@ -14,7 +14,7 @@ pub(crate) fn themed(fg: u8) -> u8 {
 }
 pub(crate) fn load_config() -> (Option<usize>, Option<u64>, Option<u8>) {
     let home = std::env::var("HOME").unwrap_or_default();
-    let path = format!("{home}/.config/omni-hollywood/config.toml");
+    let path = format!("{home}/.config/hecker-rs/config.toml");
     let Ok(s) = std::fs::read_to_string(path) else { return (None, None, None) };
     let (mut splits, mut delay, mut theme) = (None, None, None);
     for line in s.lines() {

@@ -312,7 +312,7 @@ impl Widget {
                 let t = self.tick / 10;
                 let rows = [
                     "MPlayer SVN-r38407 (C) 2000-2026 MPlayer Team".to_string(),
-                    "Playing omni-shell-demo.mp4.".to_string(),
+                    "Playing hecker-demo.mp4.".to_string(),
                     "VIDEO:  [H264]  1280x720  24bpp  30.000 fps".to_string(),
                     "AUDIO:  48000 Hz, 2 ch, s16le, 192.0 kbit".to_string(),
                     format!("A: {:6.1} V: {:6.1} A-V:  0.000 ct:  0.042", t as f32 % 600.0, t as f32 % 600.0),

@@ -1,6 +1,6 @@
 [package]
 name = "hecker-rs"
-version = "0.10.1"
+version = "0.10.2"
 edition = "2024"
 description = "hollywood in one Rust binary: no tmux, no external widgets"
 license = "Apache-2.0"

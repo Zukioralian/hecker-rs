@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.10.2 - 2026-12-31
 
 - Renamed the project from omni-hollywood to hecker-rs. The Cargo package,
   the binary, the GitHub repository and the release archives all use the new

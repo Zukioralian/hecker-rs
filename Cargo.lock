@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "omni-hollywood"
-version = "0.10.0"
+name = "hecker-rs"
+version = "0.10.1"
